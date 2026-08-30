@@ -38,6 +38,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   manufactured findings, shared blind spots, arbitration by the interested
   party) with the countermeasure built in for each.
 - `docs/fr/template-spec-driven.md` — French presentation of the template.
+- `templates/spec-driven-fr/` — the same ten-phase pipeline with all of its
+  prose in French: the two conventions, the fourteen commands, the `challenger`
+  and `scout` agents, the thirteen artifact skeletons, and the human-facing
+  messages of `checks.sh`. Identifiers stay English by design — command names,
+  artifact filenames, phase statuses (`todo`…`stale`), verdicts
+  (`accept`/`revise`/`reject`), severities, `SCAFFOLD:` and `CHECKS_RESULT` are
+  parsed by the commands and cited by `docs/`, so translating them would break
+  reconciliation. The rule is stated in the template's own
+  `conventions/pipeline.md` under *Langue*, and the artifacts Claude produces
+  are written in French.
 - `templates/enterprise-monorepo/` — a complete, working Claude Code setup for a
   multi-directory, ticket-driven repository, meant to be copied and adapted per
   project:

@@ -201,6 +201,9 @@ préparé, contredit et rapporté* — pas la décision de savoir s'il est corre
 
 ## Voir aussi
 
+- [`templates/spec-driven-fr/`](../../templates/spec-driven-fr/README.md) — la
+  configuration elle-même en français (commandes, agents, conventions,
+  squelettes) ; cette page-ci n'en est que la présentation
 - [dual-ai-challenge.md](dual-ai-challenge.md) — la méthode à deux modèles et ses
   modes de défaillance
 - [ticket-workflow.md](ticket-workflow.md) — le pipeline plus léger en quatre

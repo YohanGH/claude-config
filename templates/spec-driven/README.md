@@ -196,6 +196,8 @@ reported* — not the decision about whether it is correct.
 
 ## See also
 
+- [`templates/spec-driven-fr/`](../spec-driven-fr/README.md) — the same
+  template with all of its prose in French; identifiers stay English
 - [`docs/dual-ai-challenge.md`](../../docs/dual-ai-challenge.md) — the two-model
   method and its failure modes
 - [`docs/ticket-workflow.md`](../../docs/ticket-workflow.md) — the lighter
